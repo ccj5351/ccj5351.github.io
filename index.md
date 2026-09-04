@@ -77,7 +77,7 @@ to start the research in the field of computer vision. Cheers!
 - 2017/12/14 : Finished the last course required by Ph.D. degree.
 - 2017/05/09 : Passed Ph.D. written qualifying exam (Algorithm, Functional Programming Language, and Operating System).
 - 2017/03/12 : One paper was accepted by ICDCS'17.
-- 2016/02/01 : Received Master of Engineering in Electrical Engineering at Stevens.
+- 2016/02/03 : Received Master of Engineering in Electrical Engineering at Stevens.
 - 2015/01/01 : Started my Ph.D. study in Computer Science at Stevens.
 - 2013/08/20 : Started my master study in Electrical Engineering at Stevens.
 
