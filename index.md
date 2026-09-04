@@ -90,10 +90,10 @@ to start the research in the field of computer vision. Cheers!
   - Transactions on Pattern Analysis and Machine Intelligence (TPAMI)
 
 - Reviewer for the following conferences:
-  - The IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR'23,'24,'25, '26)
+  - The IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR'23,'24,'25,'26)
   - International Conference on Computer Vision (ICCV'23,'25)
-  - European Conference on Computer Vision (ECCV'24, '26)
-  - Conference on Neural Information Processing Systems (NeurIPS'23,'25, '26)
+  - European Conference on Computer Vision (ECCV'24,'26)
+  - Conference on Neural Information Processing Systems (NeurIPS'23,'25,'26)
   - AAAI Conference on Artificial Intelligence (AAAI'22,'23,'25,'26)
   - International Conference on Pattern Recognition (ICPR'22)
   - International Conference on Multimedia Information Processing and Retrieval (MIPR'22)
