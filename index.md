@@ -6,7 +6,7 @@ title: Changjiang's Homepage
 
 ## About Me
 
-I am serving as a Senior Software Engineer at Google, San Jose, on the XR Core Tech team, focusing on XR Perception On-Device AI. My work centers on perception algorithm design and optimization, building on-device multimodal perception runtimes and AI to power responsive, low-latency user experiences on AI glasses.
+I am serving as a Senior Software Engineer at Google, San Jose, on the XR Core Tech team, focusing on XR Perception On-Device AI. My work centers on perception algorithm design and optimization, building on-device multimodal perception runtimes and AI to power responsive, low-latency user experiences on Google XR products.
 
 Before that, I was an applied Research Scientist at Meta, New York, on the ML Modeling and Optimization team within AR Input & Interaction of Reality Labs, where I focused on R&D in AR and on-device AI. Earlier, I was a Research Engineer at OPPO US Research Center (InnoPeak Technology) in Palo Alto, CA. My projects at OPPO spanned from learnable ISP (RAW-to-sRGB) and image/video super-resolution and enhancement for mobile devices, to 3D reconstruction for XR headsets.
 
