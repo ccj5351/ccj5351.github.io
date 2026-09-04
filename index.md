@@ -6,9 +6,9 @@ title: Changjiang's Homepage
 
 ## About Me
 
-I am serving as a Research Scientist at Meta, New York, on the ML Modeling and Optimization team within AR Input & Interaction of Reality Labs, where I focus on R&D in AR and on-device AI. My research interests lie at the intersection of 3D vision, machine learning, and generative AI. I also enjoy investigating network architectures and compression for on-device deployment. My work aims to advance the capabilities and applications of 2D/3D vision and machine perception technologies, contributing to innovative solutions in human-computer interaction.
+I am serving as a Senior Software Engineer at Google, San Jose, on the XR Core Tech team, focusing on XR Perception On-Device AI. My work centers on perception algorithm design and optimization, building on-device multimodal perception runtimes and AI to power responsive, low-latency user experiences on AI glasses.
 
-Prior to that, I was a Research Engineer at OPPO US Research Center (InnoPeak Technology) in Palo Alto, CA, from June 2021 to May 2025. My projects at OPPO spanned from learnable ISP (RAW-to-sRGB) and image/video super-resolution and enhancement for mobile devices, to 3D reconstruction for XR headsets.
+Before that, I was an applied Research Scientist at Meta, New York, on the ML Modeling and Optimization team within AR Input & Interaction of Reality Labs, where I focused on R&D in AR and on-device AI. Earlier, I was a Research Engineer at OPPO US Research Center (InnoPeak Technology) in Palo Alto, CA. My projects at OPPO spanned from learnable ISP (RAW-to-sRGB) and image/video super-resolution and enhancement for mobile devices, to 3D reconstruction for XR headsets.
 
 I earned my Ph.D. in Computer Science from <a href = "http://www.stevens.edu" target = "_blank"> 
 Stevens Institute of Technology</a>, with the guidance of my advisor, <a href = "https://mordohai.github.io/" target = "_blank"> 
@@ -19,11 +19,14 @@ Prior to attending Stevens, I received my Bachelor's Degree of Engineering from
 and pursued Master's Degree at <a href = "http://en.xjtu.edu.cn/" target = "_blank"> Xi'an Jiaotong University</a>, 
 in China.
 
+My **research interests** lie at the intersection of 3D vision, machine learning, and generative AI. I also enjoy investigating network architectures and compression for on-device deployment. My work aims to advance the capabilities and applications of 2D/3D vision and machine perception technologies, contributing to innovative solutions in human-computer interaction.
+
 ---
 
 
 ## News
 
+- 2025/08/31: Started a new role as a Senior Software Engineer at Google, San Jose.
 - 2025/06/13: Recognized as an Outstanding Reviewer for CVPR 2025.
 - 2025/06/02: Started a new role as an Applied Research Scientist at Meta, NYC.
 - 2025/03/--: One paper was accepted to LNCS 2025: [Dynamic voxel grid optimization for high-fidelity rgb-d supervised surface reconstruction](https://arxiv.org/pdf/2304.06178).
@@ -87,10 +90,10 @@ to start the research in the field of computer vision. Cheers!
   - Transactions on Pattern Analysis and Machine Intelligence (TPAMI)
 
 - Reviewer for the following conferences:
-  - The IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR'23,'24,'25)
+  - The IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR'23,'24,'25, '26)
   - International Conference on Computer Vision (ICCV'23,'25)
-  - European Conference on Computer Vision (ECCV'24)
-  - Conference on Neural Information Processing Systems (NeurIPS'23,'25)
+  - European Conference on Computer Vision (ECCV'24, '26)
+  - Conference on Neural Information Processing Systems (NeurIPS'23,'25, '26)
   - AAAI Conference on Artificial Intelligence (AAAI'22,'23,'25,'26)
   - International Conference on Pattern Recognition (ICPR'22)
   - International Conference on Multimedia Information Processing and Retrieval (MIPR'22)
