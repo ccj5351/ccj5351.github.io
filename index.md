@@ -26,6 +26,7 @@ My **research interests** lie at the intersection of 3D vision, machine learning
 
 ## News
 
+- 2026/10/16: Recognized as an Outstanding Reviewer for CVPR 2026.
 - 2025/08/31: Started a new role as a Senior Software Engineer at Google, San Jose.
 - 2025/06/13: Recognized as an Outstanding Reviewer for CVPR 2025.
 - 2025/06/02: Started a new role as an Applied Research Scientist at Meta, NYC.
